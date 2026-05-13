@@ -1,0 +1,113 @@
+<!-- forget.html -->
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Forgot Password</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial;
+    }
+
+    body{
+      background:#f2f2f2;
+    }
+
+    .forget-container{
+      width:350px;
+      background:white;
+      margin:100px auto;
+      padding:30px;
+      border-radius:10px;
+      box-shadow:0 0 10px rgba(0,0,0,0.2);
+    }
+
+    .forget-logo{
+      width:100px;
+      display:block;
+      margin:auto;
+      margin-bottom:20px;
+    }
+
+    h2{
+      text-align:center;
+      margin-bottom:20px;
+    }
+
+    input{
+      width:100%;
+      padding:12px;
+      margin-bottom:15px;
+      border:1px solid #ccc;
+      border-radius:5px;
+    }
+
+    button{
+      width:100%;
+      padding:12px;
+      border:none;
+      background:black;
+      color:white;
+      border-radius:5px;
+      cursor:pointer;
+    }
+
+    button:hover{
+      background:#333;
+    }
+
+    .back-link{
+      margin-top:15px;
+      text-align:center;
+    }
+
+    .back-link a{
+      text-decoration:none;
+      color:black;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<div class="forget-container">
+
+  <img src="logo/logo.png" class="forget-logo">
+
+  <h2>Forgot Password</h2>
+
+  <input type="email" placeholder="Enter Your Email" id="email">
+
+  <button onclick="resetPassword()">Reset Password</button>
+
+  <p class="back-link">
+    <br>
+    <a href="index.html">Back to Login</a>
+  </p>
+
+</div>
+
+<script>
+
+function resetPassword(){
+
+  let email = document.getElementById("email").value;
+
+  if(email == ""){
+    alert("Please enter your email");
+    return;
+  }
+
+  alert("Password reset link sent to " + email);
+
+}
+
+</script>
+
+</body>
+</html>
